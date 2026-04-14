@@ -1,0 +1,110 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    Page header.
+}}
+{{{ output.doctype }}}
+<html {{{ output.htmlattributes }}}>
+<head>
+    <title>{{{ output.page_title }}}</title>
+    <link rel="shortcut icon" href="{{{ output.favicon }}}" />
+    {{{ output.standard_head_html }}}
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    /* Navbar link colors - Blue default, Orange when active */
+    nav.navbar.fixed-top .nav-link,
+    nav.navbar.fixed-top .navbar-nav .nav-link,
+    nav.navbar.fixed-top .navigation .nav-link,
+    nav.navbar.fixed-top .moremenu .nav-link,
+    nav.navbar.fixed-top .navbar-nav > li > a,
+    nav.navbar.fixed-top ul.navbar-nav a,
+    nav.navbar.fixed-top .nav-item > a,
+    .moremenu .nav-link {
+        color: #0056b3 !important;
+    }
+    nav.navbar.fixed-top .nav-link.active,
+    nav.navbar.fixed-top .nav-link[aria-current="page"],
+    nav.navbar.fixed-top .nav-item.active > .nav-link,
+    .moremenu .nav-link.active {
+        color: #ff6600 !important;
+        font-weight: 700 !important;
+    }
+    nav.navbar.fixed-top .nav-link:hover {
+        color: #003d82 !important;
+    }
+    nav.navbar.fixed-top {
+        background-color: #ffffff !important;
+    }
+
+    /* FULL WIDTH - Main page only */
+    body.path-site #page-content,
+    body.path-site #region-main,
+    body.path-site #region-main-box,
+    body.path-site .limitedwidth,
+    body.path-site .course-content {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Footer - White text on dark background */
+    #uu-footer,
+    #uu-footer *,
+    #uu-footer .footer-inner-container,
+    #uu-footer .footer-logo,
+    #uu-footer .footer-logo span,
+    #uu-footer .footer-about-text,
+    #uu-footer .footer-heading,
+    #uu-footer .footer-links,
+    #uu-footer .footer-links li,
+    #uu-footer .footer-links a,
+    #uu-footer .footer-contact-item,
+    #uu-footer .footer-contact-item span,
+    #uu-footer .footer-contact-item a,
+    #uu-footer .footer-bottom,
+    #uu-footer .footer-bottom span,
+    #uu-footer .footer-bottom a,
+    #uu-footer .footer-social,
+    #uu-footer .footer-social a,
+    #uu-footer p,
+    #uu-footer span,
+    #uu-footer div,
+    #uu-footer li,
+    #uu-footer h1,
+    #uu-footer h2,
+    #uu-footer h3,
+    #uu-footer h4,
+    #uu-footer h5,
+    #uu-footer h6,
+    #uu-footer strong,
+    #uu-footer b,
+    #uu-footer a,
+    #uu-footer hr.footer-divider {
+        color: #ffffff !important;
+    }
+    #uu-footer {
+        background-color: #1a1a2e !important;
+    }
+    #uu-footer a:hover {
+        color: #0056b3 !important;
+        text-decoration: underline !important;
+    }
+    #uu-footer .footer-divider {
+        border-color: rgba(255,255,255,0.3) !important;
+    }
+    </style>
+</head>

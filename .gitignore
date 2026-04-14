@@ -1,0 +1,28 @@
+# Moodle data directory
+moodledata/
+config.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qwen settings
+.qwen/
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
+*.tmp

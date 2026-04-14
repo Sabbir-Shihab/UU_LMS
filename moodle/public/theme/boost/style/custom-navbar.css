@@ -1,0 +1,37 @@
+/* Force navbar link colors - Blue default, Orange when active */
+
+/* Default: Blue text */
+nav.navbar.fixed-top .nav-link,
+nav.navbar.fixed-top a.nav-link,
+nav.navbar.fixed-top .navbar-nav .nav-link,
+nav.navbar.fixed-top .navigation .nav-link,
+nav.navbar.fixed-top .moremenu .nav-link,
+nav.navbar.fixed-top .navbar-nav > li > a,
+nav.navbar.fixed-top ul.navbar-nav a,
+nav.navbar.fixed-top .nav-item > a,
+.moremenu .nav-link {
+    color: #0056b3 !important;
+    background: transparent !important;
+}
+
+/* Active/Current page - Orange */
+nav.navbar.fixed-top .nav-link.active,
+nav.navbar.fixed-top .nav-link[aria-current="page"],
+nav.navbar.fixed-top .nav-item.active > .nav-link,
+.moremenu .nav-link.active,
+.primary-navigation .nav-item.active .nav-link {
+    color: #ff6600 !important;
+    font-weight: 700 !important;
+}
+
+/* Hover - Darker blue */
+nav.navbar.fixed-top .nav-link:hover,
+nav.navbar.fixed-top a.nav-link:hover,
+nav.navbar.fixed-top .navbar-nav .nav-link:hover {
+    color: #003d82 !important;
+}
+
+/* White navbar background */
+nav.navbar.fixed-top {
+    background-color: #ffffff !important;
+}

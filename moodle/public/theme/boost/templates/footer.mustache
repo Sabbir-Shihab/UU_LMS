@@ -1,0 +1,147 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template theme_boost/footer
+
+    Page footer.
+}}
+
+<footer id="uu-footer" class="uu-footer-pro">
+    <div class="footer-inner-container">
+        <div class="row">
+            <!-- About -->
+            <div class="col-lg-4 mb-4 mb-lg-0">
+                <div class="footer-logo">
+                    <i class="fa fa-graduation-cap"></i>
+                    <span>Uttara University</span>
+                </div>
+                <p class="footer-about-text">Established in 2003, Uttara University is a distinguished private university in Bangladesh committed to excellence in teaching, research, and community service.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/UttaraUniversityOfficial" target="_blank"><i class="fa fa-facebook"></i></a>
+                    <a href="https://twitter.com/UttaraUnivBD" target="_blank"><i class="fa fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/school/uttara-university/" target="_blank"><i class="fa fa-linkedin"></i></a>
+                    <a href="https://www.youtube.com/@UttaraUniversity" target="_blank"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="footer-links">
+                    <li><a href="https://www.uttara.ac.bd/" target="_blank">Main Website</a></li>
+                    <li><a href="https://www.uttara.ac.bd/news-and-events" target="_blank">News & Events</a></li>
+                    <li><a href="https://www.uttara.ac.bd/admission" target="_blank">Admissions</a></li>
+                    <li><a href="https://www.uttara.ac.bd/notice" target="_blank">Notices</a></li>
+                    <li><a href="https://www.uttara.ac.bd/result" target="_blank">Results</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources -->
+            <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                <h6 class="footer-heading">Resources</h6>
+                <ul class="footer-links">
+                    <li><a href="https://www.uttara.ac.bd/result/running" target="_blank">Running Students</a></li>
+                    <li><a href="https://www.uttara.ac.bd/result-archive" target="_blank">Result Archive</a></li>
+                    <li><a href="https://www.uttara.ac.bd/library" target="_blank">Library</a></li>
+                    <li><a href="https://erp.uttara.ac.bd/" target="_blank">MYUU ERP</a></li>
+                    <li><a href="https://www.uttara.ac.bd/contact-us" target="_blank">Help & Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-4 col-md-4">
+                <h6 class="footer-heading">Contact</h6>
+                <div class="footer-contact-item">
+                    <i class="fa fa-map-marker"></i>
+                    <span>Uttara University, Dhaka, Bangladesh</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa fa-phone"></i>
+                    <a href="tel:+8809640888272">096 40 UTTARA (888272)</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa fa-envelope"></i>
+                    <a href="mailto:info@uttara.ac.bd">info@uttara.ac.bd</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa fa-globe"></i>
+                    <a href="https://www.uttara.ac.bd/" target="_blank">www.uttara.ac.bd</a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 Uttara University. All rights reserved.</span>
+            <span><a href="#">Privacy</a> <a href="#">Terms</a></span>
+        </div>
+    </div>
+</footer>
+
+<div style="display:none;">
+<footer id="page-footer" class="footer-popover bg-white">
+    <div data-region="footer-container-popover">
+        {{#output.has_communication_links}}
+            <button onclick="window.open('{{output.communication_url}}', '_blank', 'noreferrer')" class="btn btn-icon rounded-circle bg-primary text-white btn-footer-communication" aria-label="{{#str}}communicationroomlink, course{{/str}}">
+                {{#pix}}t/messages-o, core{{/pix}}
+            </button>
+        {{/output.has_communication_links}}
+        <button class="btn btn-icon rounded-circle bg-secondary btn-footer-popover" data-action="footer-popover" aria-label="{{#str}}showfooter, theme_boost{{/str}}">
+            {{#pix}}e/question, core{{/pix}}
+        </button>
+    </div>
+    <div class="footer-content-popover container" data-region="footer-content-popover">
+        {{#output.has_communication_links}}
+            <div class="footer-section p-3 border-bottom footer-link-communication">
+                <div class="footer-support-link">{{{ output.communication_link }}}</div>
+            </div>
+        {{/output.has_communication_links}}
+        {{# output.has_popover_links }}
+            <div class="footer-section p-3 border-bottom">
+                {{# output.page_doc_link }}
+                    <div class="footer-support-link">{{{ output.page_doc_link }}}</div>
+                {{/ output.page_doc_link }}
+                {{# output.services_support_link }}
+                    <div class="footer-support-link">{{{ output.services_support_link }}}</div>
+                {{/ output.services_support_link }}
+                {{# output.supportemail }}
+                    <div class="footer-support-link">{{{ output.supportemail }}}</div>
+                {{/ output.supportemail }}
+            </div>
+        {{/ output.has_popover_links }}
+        <div class="footer-section p-3 border-bottom">
+            <div class="logininfo">{{{ output.login_info }}}</div>
+            <div class="tool_usertours-resettourcontainer"></div>
+            {{{ output.standard_footer_html }}}
+            {{{ output.standard_end_of_body_html }}}
+        </div>
+        <div class="footer-section p-3">
+            <div>{{#str}}version, core{{/str}} {{{ output.moodle_release }}}</div>
+        </div>
+    </div>
+    <div class="footer-content-debugging footer-dark bg-dark text-light">
+        <div class="container-fluid footer-dark-inner">{{{ output.debug_footer_html }}}</div>
+    </div>
+</footer>
+</div>
+
+{{#js}}
+require(['theme_boost/footer-popover'], function(FooterPopover) {
+    FooterPopover.init();
+});
+{{/js}}
